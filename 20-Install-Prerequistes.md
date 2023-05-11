@@ -1,6 +1,6 @@
 # Install prerequisites
 
-Tested on:
+The generator has been tested on the following platforms:
 
 - macOS (Venture)
 - Windows 11 on Intel and Windows 11 on ARM
