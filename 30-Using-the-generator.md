@@ -49,13 +49,14 @@ The following sections describe the blog.yaml file.
 
 ### Global metadata
 
-| Property          | Description                                                                                                                                                                |
-| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| name              | The name of the blog campaign. For example, `30DaysOfAzureAI`                                                                                                              |
-| static_img_folder | This is the path to the Docusaurus static images folder.                                                                                                                   |
+| Property | Description  |
+| ---------- | ---------- |
+| name              | The name of the blog campaign. For example, `30DaysOfAzureAI` |
+| template          | The name of the blog template. For example, `lite` or `original`. The templates are stored in the `assets/templates` folder. |
+| static_img_folder | This is the path to the Docusaurus static images folder. |
 | static_img_path   | This is the url path used when sharing daily banner posts on social media. For example, https://raw.githubusercontent.com/AzureAiDevs/hub/main/website/static/img/2023-aia |
-| daily_blog_url    | The URL to the daily blog posts. The url is used when sharing blogs via social media. For example, https://azureaidevs.github.io/hub/2023-aia                              |
-| social_tags       | The social tags for the blog campaign. For example, `30DaysOfAzureAI`                                                                                                      |
+| daily_blog_url    | The URL to the daily blog posts. The url is used when sharing blogs via social media. For example, https://azureaidevs.github.io/hub/2023-aia  |
+| social_tags       | The social tags for the blog campaign. For example, `30DaysOfAzureAI` |
 
 ### Daily blog metadata
 
